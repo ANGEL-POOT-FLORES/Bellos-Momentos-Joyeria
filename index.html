@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Bellos Momentos Joyeria | Proyecto Ejido - TecNM Campus FCP</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Capa 1: El lienzo gráfico (Neblina estrellada / Amanecer con nubes) -->
+    <canvas id="canvas">Tu navegador no soporta el elemento canvas.</canvas>
+
+    <!-- Capa 2: Interfaz adaptable -->
+    <div class="interfaz">
+      <!-- BANDA SUPERIOR ADAPTABLE -->
+      <header class="banda-superior" id="banda-superior">
+        <div class="barra-izquierda">
+          <!-- Marca: Logo circular + Título (lleva a la ubicación exacta) -->
+          <a
+            id="enlace-marca-ubicacion"
+            href="https://www.google.com/maps/search/?api=1&query=19.57460,-88.03575"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="marca-contenedor"
+            title="Ver ubicación de Bellos Momentos Joyeria en Google Maps"
+          >
+            <img
+              src="./assets/logo_bellos_momentos.png"
+              alt="Logo Bellos Momentos"
+              class="logo-circular"
+            />
+            <h1 class="titulo">Bellos Momentos Joyeria</h1>
+          </a>
+
+          <button id="btn-menu-movil" class="btn btn-icono" aria-label="Abrir menú" title="Menú">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Menú principal -->
+        <nav class="menu-navegacion" id="menu-navegacion">
+          <button class="btn nav-btn activo" data-seccion="Inicio">Inicio</button>
+          <button class="btn nav-btn" data-seccion="Contacto y Ubicación">Contacto y Ubicación</button>
+        </nav>
+
+        <!-- Control derecho: Tema -->
+        <div class="barra-derecha">
+          <button id="btn-tema" class="btn btn-tema" title="Cambiar entre modo claro y oscuro">
+            Modo Claro
+          </button>
+        </div>
+      </header>
+
+      <!-- Contenedor central -->
+      <main class="contenido-principal" id="contenido-principal">
+        <div class="tarjeta-seccion" id="tarjeta-seccion">
+          <div class="encabezado-tarjeta">
+            <h2 id="titulo-seccion">Inicio</h2>
+            <span class="badge-estado" id="badge-estado">Ecosistema Activo</span>
+          </div>
+          <div id="contenido-seccion" class="cuerpo-seccion"></div>
+        </div>
+      </main>
+    </div>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
